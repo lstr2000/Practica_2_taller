@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Sesiones - La Torre{% endblock %}
+
+{% block content %}
+<h2>Sesiones Disponibles</h2>
+<p>Consulta y reserva las salas de entretenimiento que tenemos disponibles:</p>
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>Sala</th>
+            <th>Horario</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Sala Premium</td>
+            <td>10:00 AM - 12:00 PM</td>
+            <td>Bs. 120</td>
+        </tr>
+        <tr>
+            <td>Sala Clásica</td>
+            <td>1:00 PM - 3:00 PM</td>
+            <td>Bs. 80</td>
+        </tr>
+    </tbody>
+</table>
+{% endblock %}
